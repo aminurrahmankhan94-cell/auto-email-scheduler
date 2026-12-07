@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { onAuthStateChanged, signInWithPopup, signOut } from "firebase/auth";
 import { ref, uploadBytes } from "firebase/storage";
-import { auth, googleProvider, storage } from "./firebase";
+import { auth, googleProvider, storage } from "./firebase-client.js";
 import "./style.css";
 
 const API = import.meta.env.VITE_API_BASE_URL;

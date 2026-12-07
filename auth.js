@@ -1,4 +1,4 @@
-import { auth } from "./firebase.js";
+import { auth } from "./firebase-admin.js";
 
 export async function requireUser(req, res, next) {
   try {

@@ -3,7 +3,7 @@ import express from "express";
 import cors from "cors";
 import multer from "multer";
 import { randomUUID } from "node:crypto";
-import { db, bucket, admin } from "./firebase.js";
+import { db, bucket, admin } from "./firebase-admin.js";
 import { requireUser } from "./auth.js";
 import { startWorker } from "./worker.js";
 

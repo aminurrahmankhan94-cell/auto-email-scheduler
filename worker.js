@@ -1,4 +1,4 @@
-import { db, bucket, admin } from "./firebase.js";
+import { db, bucket, admin } from "./firebase-admin.js";
 import { Resend } from "resend";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
