@@ -1,7 +1,10 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    // All reads/writes go through the authenticated server API (Admin SDK).
-    match /{document=**} { allow read, write: if false; }
+    // All data access goes through the authenticated backend Admin SDK.
+    // Firebase Admin SDK requests are governed by Google Cloud IAM, not these rules.
+    match /{document=**} {
+      allow read, write: if false;
+    }
   }
 }
